@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Sushil Sekhar Satapathy</h1>
+<h1 align="center">Hi 👋, I'm Sushil</h1>
 
 📫 How to reach me
 - **sushilsekhar300@gmail.com**
